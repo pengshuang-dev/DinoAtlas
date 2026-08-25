@@ -21,32 +21,11 @@
             padding: 48px 40px;
             box-shadow: 0 1px 4px rgba(0,0,0,0.08);
         }
-        h1 {
-            font-size: 28px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            color: #1a1a1a;
-        }
-        .subtitle {
-            font-size: 14px;
-            color: #888;
-            margin-bottom: 32px;
-        }
-        h2 {
-            font-size: 18px;
-            font-weight: 600;
-            margin-top: 28px;
-            margin-bottom: 10px;
-            color: #1a1a1a;
-        }
-        p {
-            font-size: 15px;
-            margin-bottom: 14px;
-        }
-        ul {
-            margin: 8px 0 14px 24px;
-            font-size: 15px;
-        }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
+        .subtitle { font-size: 14px; color: #888; margin-bottom: 24px; }
+        h2 { font-size: 18px; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: #1a1a1a; }
+        p { font-size: 15px; margin-bottom: 14px; }
+        ul { margin: 8px 0 14px 24px; font-size: 15px; }
         li { margin-bottom: 6px; }
         .contact {
             margin-top: 36px;
@@ -57,42 +36,302 @@
         }
         a { color: #2563eb; text-decoration: none; }
         a:hover { text-decoration: underline; }
+        .lang-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 28px;
+        }
+        .lang-bar button {
+            padding: 6px 14px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            background: #fff;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #555;
+        }
+        .lang-bar button:hover { border-color: #2563eb; color: #2563eb; }
+        .lang-bar button.active {
+            background: #2563eb;
+            color: #fff;
+            border-color: #2563eb;
+        }
+        .section { display: none; }
+        .section.active { display: block; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="subtitle">Last updated: August 24, 2026</p>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="subtitle" id="page-subtitle">Last updated: August 24, 2026</p>
 
-        <p>This Privacy Policy describes how <strong>Peng Shuang</strong> ("we", "us", or "our") handles your information when you use the <strong>Dinosaurs</strong> app (the "App").</p>
+        <div class="lang-bar" id="lang-bar">
+            <button data-lang="en" class="active">English</button>
+            <button data-lang="zh-Hans">简体中文</button>
+            <button data-lang="zh-Hant">繁體中文</button>
+            <button data-lang="ja">日本語</button>
+            <button data-lang="ko">한국어</button>
+            <button data-lang="fr">Français</button>
+            <button data-lang="es">Español</button>
+        </div>
 
-        <h2>No Data Collection</h2>
-        <p>The App does <strong>not</strong> collect, store, or transmit any personal data. There is no user account system, no analytics tracking, and no third-party data sharing. All information you create within the App — such as favorites and exploration history — is stored <strong>locally on your device only</strong> and never leaves it.</p>
+        <!-- ====== English ====== -->
+        <div class="section active" id="sec-en">
+            <p>This Privacy Policy describes how <strong>Peng Shuang</strong> ("we", "us", or "our") handles your information when you use the <strong>Dinosaurs</strong> app (the "App").</p>
 
-        <h2>Camera</h2>
-        <p>The App requests access to your camera solely to enable the Augmented Reality (AR) feature, which lets you place a life-size dinosaur model in your surroundings and take photos with it. Camera access is used only in real-time preview and is not recorded or transmitted.</p>
+            <h2>No Data Collection</h2>
+            <p>The App does <strong>not</strong> collect, store, or transmit any personal data. There is no user account system, no analytics tracking, and no third-party data sharing. All information you create within the App — such as favorites and exploration history — is stored <strong>locally on your device only</strong> and never leaves it.</p>
 
-        <h2>Photo Library</h2>
-        <p>The App requests permission to save photos to your photo library only when you explicitly choose to save a photo you have taken with a dinosaur model in AR mode. No photos are accessed, read, or uploaded without your action.</p>
+            <h2>Camera</h2>
+            <p>The App requests access to your camera solely to enable the Augmented Reality (AR) feature, which lets you place a life-size dinosaur model in your surroundings and take photos with it. Camera access is used only in real-time preview and is not recorded or transmitted.</p>
 
-        <h2>In-App Purchases</h2>
-        <p>The App offers a one-time in-app purchase to unlock all dinosaur content. Purchase transactions are processed by Apple through StoreKit. We do not receive, store, or have access to your payment information, including credit card numbers or billing addresses.</p>
+            <h2>Photo Library</h2>
+            <p>The App requests permission to save photos to your photo library only when you explicitly choose to save a photo you have taken with a dinosaur model in AR mode. No photos are accessed, read, or uploaded without your action.</p>
 
-        <h2>Children's Privacy</h2>
-        <p>The App is designed for users of all ages, including children. Since we do not collect any personal information, there is no risk to children's privacy through our App.</p>
+            <h2>In-App Purchases</h2>
+            <p>The App offers a one-time in-app purchase to unlock all dinosaur content. Purchase transactions are processed by Apple through StoreKit. We do not receive, store, or have access to your payment information, including credit card numbers or billing addresses.</p>
 
-        <h2>Third-Party Services</h2>
-        <p>The App does not integrate any third-party SDKs, analytics services, advertising networks, or social media platforms that collect data.</p>
+            <h2>Children's Privacy</h2>
+            <p>The App is designed for users of all ages, including children. Since we do not collect any personal information, there is no risk to children's privacy through our App.</p>
 
-        <h2>Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated revision date. We encourage you to review this page periodically.</p>
+            <h2>Third-Party Services</h2>
+            <p>The App does not integrate any third-party SDKs, analytics services, advertising networks, or social media platforms that collect data.</p>
 
-        <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-        <p class="contact">
-            <strong>Peng Shuang</strong><br>
-            Email: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
-        </p>
+            <h2>Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated revision date. We encourage you to review this page periodically.</p>
+
+            <h2>Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                Email: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 简体中文 ====== -->
+        <div class="section" id="sec-zh-Hans">
+            <p>本隐私政策描述了 <strong>Peng Shuang</strong>（"我们"）在您使用 <strong>Dinosaurs</strong> App 时如何处理您的信息。</p>
+
+            <h2>不收集数据</h2>
+            <p>本 App <strong>不会</strong>收集、存储或传输任何个人数据。没有用户账户系统、没有分析追踪、没有第三方数据共享。您在 App 中创建的所有信息（如收藏和浏览记录）仅<strong>存储在您的设备本地</strong>，不会离开设备。</p>
+
+            <h2>相机</h2>
+            <p>App 仅在启用增强现实（AR）功能时请求访问相机，让您可以在周围环境中放置等比例恐龙模型并拍照。相机访问仅用于实时预览，不会被录制或传输。</p>
+
+            <h2>照片库</h2>
+            <p>仅当您主动选择保存在 AR 模式下拍摄的恐龙照片时，App 才会请求将照片保存到照片库。未经您的操作，不会访问、读取或上传任何照片。</p>
+
+            <h2>应用内购买</h2>
+            <p>App 提供一次性应用内购买以解锁所有恐龙内容。购买交易由 Apple 通过 StoreKit 处理。我们不会接收、存储或访问您的付款信息，包括信用卡号或账单地址。</p>
+
+            <h2>儿童隐私</h2>
+            <p>本 App 面向所有年龄的用户，包括儿童。由于我们不收集任何个人信息，因此不存在通过本 App 对儿童隐私造成风险的可能。</p>
+
+            <h2>第三方服务</h2>
+            <p>本 App 不集成任何收集数据的第三方 SDK、分析服务、广告网络或社交媒体平台。</p>
+
+            <h2>隐私政策的变更</h2>
+            <p>我们可能会不时更新本隐私政策。任何变更都将反映在本页面上，并附上更新的修订日期。建议您定期查看本页。</p>
+
+            <h2>联系我们</h2>
+            <p>如对本隐私政策有任何疑问，请通过以下方式联系：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                邮箱：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 繁體中文 ====== -->
+        <div class="section" id="sec-zh-Hant">
+            <p>本隱私政策描述 <strong>Peng Shuang</strong>（「我們」）在您使用 <strong>Dinosaurs</strong> App 時如何處理您的資訊。</p>
+
+            <h2>不收集資料</h2>
+            <p>本 App <strong>不會</strong>收集、儲存或傳輸任何個人資料。沒有使用者帳戶系統、沒有分析追蹤、沒有第三方資料共享。您在 App 中建立的所有資訊（如收藏和瀏覽記錄）僅<strong>儲存在您的裝置本機</strong>，不會離開裝置。</p>
+
+            <h2>相機</h2>
+            <p>App 僅在啟用擴增實境（AR）功能時請求存取相機，讓您可以在周圍環境中放置等比例恐龍模型並拍照。相機存取僅用於即時預覽，不會被錄製或傳輸。</p>
+
+            <h2>照片資料庫</h2>
+            <p>僅當您主動選擇儲存在 AR 模式下拍攝的恐龍照片時，App 才會請求將照片儲存到照片資料庫。未經您的操作，不會存取、讀取或上傳任何照片。</p>
+
+            <h2>App 內購買</h2>
+            <p>App 提供一次性 App 內購買以解鎖所有恐龍內容。購買交易由 Apple 透過 StoreKit 處理。我們不會接收、儲存或存取您的付款資訊，包括信用卡號或帳單地址。</p>
+
+            <h2>兒童隱私</h2>
+            <p>本 App 面向所有年齡的使用者，包括兒童。由於我們不收集任何個人資訊，因此不存在透過本 App 對兒童隱私造成風險的可能。</p>
+
+            <h2>第三方服務</h2>
+            <p>本 App 不整合任何收集資料的第三方 SDK、分析服務、廣告網路或社群媒體平台。</p>
+
+            <h2>隱私政策的變更</h2>
+            <p>我們可能會不時更新本隱私政策。任何變更都將反映在本頁面上，並附上更新的修訂日期。建議您定期檢視本頁。</p>
+
+            <h2>聯絡我們</h2>
+            <p>如對本隱私政策有任何疑問，請透過以下方式聯繫：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                電子郵件：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 日本語 ====== -->
+        <div class="section" id="sec-ja">
+            <p>本プライバシーポリシーは、<strong>Peng Shuang</strong>（「私たち」）が、お客様が <strong>Dinosaurs</strong> アプリ（「本アプリ」）をご利用になる際の情報の取り扱いについて説明するものです。</p>
+
+            <h2>データ収集なし</h2>
+            <p>本アプリは個人データを<strong>収集、保存、送信することはありません</strong>。ユーザーアカウントシステム、分析トラッキング、第三者へのデータ共有はありません。アプリ内で作成された情報（お気に入りや探索履歴など）は、すべて<strong>お客様のデバイス上にのみローカルで保存</strong>され、外部に送信されることはありません。</p>
+
+            <h2>カメラ</h2>
+            <p>アプリがカメラへのアクセスを要求するのは、拡張現実（AR）機能を有効にする場合のみです。これにより、実物大の恐竜モデルを周囲に配置して写真を撮影できます。カメラアクセスはリアルタイムプレビューにのみ使用され、録画や送信は行われません。</p>
+
+            <h2>フォトアルバム</h2>
+            <p>AR モードで撮影した恐竜の写真を保存する場合にのみ、アプリはフォトアルバムへの保存を要求します。お客様の操作なしに写真がアクセス、読み取り、またはアップロードされることはありません。</p>
+
+            <h2>アプリ内購入</h2>
+            <p>本アプリは、すべての恐竜コンテンツをアンロックするワンタイムのアプリ内購入を提供します。購入取引は Apple により StoreKit を通じて処理されます。クレジットカード番号や請求先住所を含む支払い情報を受信、保存、またはアクセスすることはありません。</p>
+
+            <h2>お子様のプライバシー</h2>
+            <p>本アプリは子供を含むすべての年齢のユーザー向けに設計されています。個人情報を収集しないため、本アプリを通じてお子様のプライバシーにリスクが生じることはありません。</p>
+
+            <h2>第三者サービス</h2>
+            <p>本アプリはデータを収集する第三者 SDK、分析サービス、広告ネットワーク、またはソーシャルメディアプラットフォームを統合していません。</p>
+
+            <h2>本プライバシーポリシーの変更</h2>
+            <p>本プライバシーポリシーは随時更新される場合があります。変更はこのページに反映され、改訂日が更新されます。定期的にこのページをご確認いただくようお願いいたします。</p>
+
+            <h2>お問い合わせ</h2>
+            <p>本プライバシーポリシーについてご質問がある場合は、以下の連絡先までお問い合わせください：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                メール：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 한국어 ====== -->
+        <div class="section" id="sec-ko">
+            <p>본 개인정보 처리방침은 <strong>Peng Shuang</strong>("저희")이 고객이 <strong>Dinosaurs</strong> 앱("앱")을 사용할 때 정보를 어떻게 처리하는지 설명합니다.</p>
+
+            <h2>데이터 수집 없음</h2>
+            <p>앱은 개인 데이터를 <strong>수집, 저장 또는 전송하지 않습니다</strong>. 사용자 계정 시스템, 분석 추적 또는 제3자 데이터 공유가 없습니다. 앱 내에서 생성한 모든 정보(즐겨찾기 및 탐색 기록 등)는 <strong>고객의 기기에만 로컬로 저장</strong>되며 기기를 떠나지 않습니다.</p>
+
+            <h2>카메라</h2>
+            <p>앱은 증강 현실(AR) 기능을 활성화할 때만 카메라 접근을 요청합니다. 이를 통해 실물 크기 공룡 모델을 주변에 배치하고 사진을 촬영할 수 있습니다. 카메라 접근은 실시간 미리보기에만 사용되며 녹화 또는 전송되지 않습니다.</p>
+
+            <h2>사진 보관함</h2>
+            <p>AR 모드에서 촬영한 공룡 사진을 저장할 때만 앱이 사진 보관함에 저장을 요청합니다. 고객의 조작 없이 사진이 접근, 읽기 또는 업로드되지 않습니다.</p>
+
+            <h2>앱 내 구매</h2>
+            <p>앱은 모든 공룡 콘텐츠를 잠금 해제하는 일회성 앱 내 구매를 제공합니다. 구매 거래는 Apple을 통해 StoreKit으로 처리됩니다. 신용카드 번호나 청구 주소를 포함한 결제 정보를 수신, 저장 또는 접근하지 않습니다.</p>
+
+            <h2>아동 개인정보</h2>
+            <p>앱은 아동을 포함한 모든 연령의 사용자를 위해 설계되었습니다. 개인 정보를 수집하지 않으므로 앱을 통해 아동의 개인정보에 위험이 발생하지 않습니다.</p>
+
+            <h2>제3자 서비스</h2>
+            <p>앱은 데이터를 수집하는 제3자 SDK, 분석 서비스, 광고 네트워크 또는 소셜 미디어 플랫폼을 통합하지 않습니다.</p>
+
+            <h2>개인정보 처리방침의 변경</h2>
+            <p>본 개인정보 처리방침은 수시로 업데이트될 수 있습니다. 변경 사항은 이 페이지에 반영되며 개정 날짜가 업데이트됩니다. 정기적으로 이 페이지를 확인해 주시기 바랍니다.</p>
+
+            <h2>문의하기</h2>
+            <p>본 개인정보 처리방침에 대해 질문이 있으시면 다음 연락처로 문의해 주세요:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                이메일: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== Français ====== -->
+        <div class="section" id="sec-fr">
+            <p>Cette politique de confidentialité décrit comment <strong>Peng Shuang</strong> (« nous ») traite vos informations lorsque vous utilisez l'application <strong>Dinosaurs</strong> (l'« App »).</p>
+
+            <h2>Aucune collecte de données</h2>
+            <p>L'App ne <strong>collecte, ne stocke ni ne transmet</strong> aucune donnée personnelle. Il n'y a pas de système de compte utilisateur, pas de suivi analytique et pas de partage de données avec des tiers. Toutes les informations que vous créez dans l'App — telles que les favoris et l'historique d'exploration — sont stockées <strong>localement sur votre appareil uniquement</strong> et ne le quittent jamais.</p>
+
+            <h2>Appareil photo</h2>
+            <p>L'App demande l'accès à votre appareil photo uniquement pour activer la fonction de réalité augmentée (RA), qui vous permet de placer un modèle de dinosaure grandeur nature dans votre environnement et de prendre des photos avec. L'accès à la caméra est utilisé uniquement en aperçu en temps réel et n'est ni enregistré ni transmis.</p>
+
+            <h2>Bibliothèque de photos</h2>
+            <p>L'App demande l'autorisation de sauvegarder des photos dans votre bibliothèque uniquement lorsque vous choisissez explicitement de sauvegarder une photo prise avec un modèle de dinosaure en mode RA. Aucune photo n'est accédée, lue ou téléversée sans votre action.</p>
+
+            <h2>Achats intégrés</h2>
+            <p>L'App propose un achat intégré unique pour débloquer tout le contenu sur les dinosaures. Les transactions sont traitées par Apple via StoreKit. Nous ne recevons, ne stockons ni n'avons accès à vos informations de paiement, y compris les numéros de carte de crédit ou les adresses de facturation.</p>
+
+            <h2>Confidentialité des enfants</h2>
+            <p>L'App est conçue pour les utilisateurs de tous âges, y compris les enfants. Puisque nous ne collectons aucune information personnelle, il n'y a aucun risque pour la confidentialité des enfants через notre App.</p>
+
+            <h2>Services tiers</h2>
+            <p>L'App n'intègre aucun SDK tiers, service d'analyse, réseau publicitaire ou plateforme de médias sociaux qui collecte des données.</p>
+
+            <h2>Modifications de cette politique</h2>
+            <p>Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Tout changement sera reflété sur cette page avec une date de révision mise à jour. Nous vous encourageons à consulter cette page périodiquement.</p>
+
+            <h2>Nous contacter</h2>
+            <p>Si vous avez des questions concernant cette politique de confidentialité, veuillez nous contacter à :</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                E-mail : <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== Español ====== -->
+        <div class="section" id="sec-es">
+            <p>Esta política de privacidad describe cómo <strong>Peng Shuang</strong> ("nosotros") maneja tu información cuando usas la app <strong>Dinosaurs</strong> (la "App").</p>
+
+            <h2>Sin recopilación de datos</h2>
+            <p>La App <strong>no recopila, almacena ni transmite</strong> ningún dato personal. No hay sistema de cuentas de usuario, ni seguimiento analítico, ni intercambio de datos con terceros. Toda la información que crees dentro de la App — como favoritos e historial de exploración — se almacena <strong>únicamente en tu dispositivo</strong> y nunca sale de él.</p>
+
+            <h2>Cámara</h2>
+            <p>La App solicita acceso a tu cámara únicamente para habilitar la función de realidad aumentada (RA), que te permite colocar un modelo de dinosaurio a tamaño real en tu entorno y tomar fotos con él. El acceso a la cámara se usa solo en vista previa en tiempo real y no se graba ni se transmite.</p>
+
+            <h2>Fototeca</h2>
+            <p>La App solicita permiso para guardar fotos en tu fototeca solo cuando eliges explícitamente guardar una foto tomada con un modelo de dinosaurio en modo RA. Ninguna foto se accede, lee ni sube sin tu acción.</p>
+
+            <h2>Compras integradas</h2>
+            <p>La App ofrece una compra integrada única para desbloquear todo el contenido de dinosaurios. Las transacciones son procesadas por Apple a través de StoreKit. No recibimos, almacenamos ni tenemos acceso a tu información de pago, incluidos números de tarjetas de crédito o direcciones de facturación.</p>
+
+            <h2>Privacidad de los niños</h2>
+            <p>La App está diseñada para usuarios de todas las edades, incluidos niños. Dado que no recopilamos ninguna información personal, no existe riesgo para la privacidad de los niños a través de nuestra App.</p>
+
+            <h2>Servicios de terceros</h2>
+            <p>La App no integra ningún SDK de terceros, servicio de análisis, red publicitaria ni plataforma de redes sociales que recopile datos.</p>
+
+            <h2>Cambios en esta política</h2>
+            <p>Podemos actualizar esta política de privacidad de vez en cuando. Cualquier cambio se reflejará en esta página con una fecha de revisión actualizada. Te animamos a revisar esta página periódicamente.</p>
+
+            <h2>Contacto</h2>
+            <p>Si tienes alguna pregunta sobre esta política de privacidad, contáctanos en:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                Correo: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
     </div>
+
+    <script>
+        const titles = {
+            'en':       { title: 'Privacy Policy',           subtitle: 'Last updated: August 24, 2026' },
+            'zh-Hans':  { title: '隐私政策',                  subtitle: '最后更新：2026 年 8 月 24 日' },
+            'zh-Hant':  { title: '隱私政策',                  subtitle: '最後更新：2026 年 8 月 24 日' },
+            'ja':       { title: 'プライバシーポリシー',        subtitle: '最終更新日：2026 年 8 月 24 日' },
+            'ko':       { title: '개인정보 처리방침',           subtitle: '최종 업데이트: 2026년 8월 24일' },
+            'fr':       { title: 'Politique de confidentialité', subtitle: 'Dernière mise à jour : 24 août 2026' },
+            'es':       { title: 'Política de privacidad',     subtitle: 'Última actualización: 24 de agosto de 2026' }
+        };
+        document.getElementById('lang-bar').addEventListener('click', function(e) {
+            const btn = e.target.closest('button[data-lang]');
+            if (!btn) return;
+            const lang = btn.dataset.lang;
+            document.querySelectorAll('.lang-bar button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById('sec-' + lang).classList.add('active');
+            const t = titles[lang];
+            document.getElementById('page-title').textContent = t.title;
+            document.getElementById('page-subtitle').textContent = t.subtitle;
+            document.documentElement.lang = lang;
+        });
+    </script>
 </body>
 </html>
