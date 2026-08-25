@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — Dinosaurs</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #fafafa;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 48px 40px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+        }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
+        .subtitle { font-size: 14px; color: #888; margin-bottom: 24px; }
+        h2 { font-size: 18px; font-weight: 600; margin-top: 28px; margin-bottom: 10px; color: #1a1a1a; }
+        p { font-size: 15px; margin-bottom: 14px; }
+        ul { margin: 8px 0 14px 24px; font-size: 15px; }
+        li { margin-bottom: 6px; }
+        .contact {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 14px;
+            color: #666;
+        }
+        a { color: #2563eb; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .lang-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 28px;
+        }
+        .lang-bar button {
+            padding: 6px 14px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            background: #fff;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #555;
+        }
+        .lang-bar button:hover { border-color: #2563eb; color: #2563eb; }
+        .lang-bar button.active {
+            background: #2563eb;
+            color: #fff;
+            border-color: #2563eb;
+        }
+        .section { display: none; }
+        .section.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="page-title">Support</h1>
+        <p class="subtitle" id="page-subtitle">Dinosaurs App — Technical Support</p>
+
+        <div class="lang-bar" id="lang-bar">
+            <button data-lang="en" class="active">English</button>
+            <button data-lang="zh-Hans">简体中文</button>
+            <button data-lang="zh-Hant">繁體中文</button>
+            <button data-lang="ja">日本語</button>
+            <button data-lang="ko">한국어</button>
+            <button data-lang="fr">Français</button>
+            <button data-lang="es">Español</button>
+        </div>
+
+        <!-- ====== English ====== -->
+        <div class="section active" id="sec-en">
+            <h2>Getting Started</h2>
+            <p>Welcome to <strong>Dinosaurs</strong>! Explore life-size 3D dinosaur models, learn about each species through illustrated timelines and maps, and compare sizes between different dinosaurs — even place them next to a human figure in Augmented Reality.</p>
+
+            <h2>Frequently Asked Questions</h2>
+            <ul>
+                <li><strong>How do I unlock all content?</strong> Tap the "Unlock All" button on the paywall page. The purchase is processed through Apple's App Store and unlocks every dinosaur, timeline, and map permanently.</li>
+                <li><strong>How do I restore my purchase?</strong> Go to the paywall page and tap "Restore Purchases." Make sure you are signed in with the same Apple ID used for the original purchase.</li>
+                <li><strong>Why can't I see a dinosaur in AR?</strong> AR requires a device with an A9 chip or later (iPhone 6s and newer). Make sure camera permission is enabled in Settings → Dinosaurs.</li>
+                <li><strong>How do I change the language?</strong> Go to the Profile tab and tap "Language" to choose from 7 languages. You can also follow the system language.</li>
+                <li><strong>Does the app work offline?</strong> Yes. All content is stored on your device. No internet connection is required.</li>
+            </ul>
+
+            <h2>Troubleshooting</h2>
+            <ul>
+                <li><strong>App crashes on launch:</strong> Force-close the app and reopen it. If the problem persists, restart your device.</li>
+                <li><strong>Purchase not restored:</strong> Ensure you are signed in with the correct Apple ID. Go to Settings → [Your Name] to check.</li>
+                <li><strong>AR model not appearing:</strong> Check that camera permission is granted. Move to a well-lit, flat surface for better tracking.</li>
+                <li><strong>Audio not playing:</strong> Check your device volume and make sure the silent switch is off.</li>
+            </ul>
+
+            <h2>Contact Us</h2>
+            <p>If you need further assistance, please email us:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                Email: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 简体中文 ====== -->
+        <div class="section" id="sec-zh-Hans">
+            <h2>快速入门</h2>
+            <p>欢迎使用 <strong>Dinosaurs</strong>！在这里你可以探索等比例 3D 恐龙模型，通过图文时间线和地图了解每个物种，还能对比不同恐龙的体型——甚至用增强现实把它们放到真人旁边。</p>
+
+            <h2>常见问题</h2>
+            <ul>
+                <li><strong>如何解锁全部内容？</strong> 在付费页面点击「解锁全部」。购买通过 Apple App Store 处理，永久解锁所有恐龙、时间线和地图。</li>
+                <li><strong>如何恢复购买？</strong> 进入付费页面，点击「恢复购买」。请确保使用原始购买时的 Apple ID 登录。</li>
+                <li><strong>为什么 AR 中看不到恐龙？</strong> AR 需要 A9 芯片或更新设备（iPhone 6s 及以上）。请在「设置 → Dinosaurs」中确认已开启相机权限。</li>
+                <li><strong>如何切换语言？</strong> 进入「个人」标签页，点击「语言」即可从 7 种语言中选择，也可以跟随系统语言。</li>
+                <li><strong>App 需要联网吗？</strong> 不需要。所有内容存储在本地设备上，无需网络连接。</li>
+            </ul>
+
+            <h2>故障排除</h2>
+            <ul>
+                <li><strong>启动时闪退：</strong> 强制关闭 App 后重新打开。如问题持续，请重启设备。</li>
+                <li><strong>购买无法恢复：</strong> 请确认使用正确的 Apple ID 登录，前往「设置 → [你的姓名]」检查。</li>
+                <li><strong>AR 模型不显示：</strong> 检查相机权限是否已授予。移动到光线充足、平坦的表面以获得更好的追踪效果。</li>
+                <li><strong>音频无法播放：</strong> 检查设备音量，确保静音开关已关闭。</li>
+            </ul>
+
+            <h2>联系我们</h2>
+            <p>如需进一步帮助，请发送邮件：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                邮箱：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 繁體中文 ====== -->
+        <div class="section" id="sec-zh-Hant">
+            <h2>快速入門</h2>
+            <p>歡迎使用 <strong>Dinosaurs</strong>！在這裡你可以探索等比例 3D 恐龍模型，透過圖文時間線和地圖了解每個物種，還能對比不同恐龍的體型——甚至用擴增實境把牠們放到真人旁邊。</p>
+
+            <h2>常見問題</h2>
+            <ul>
+                <li><strong>如何解鎖全部內容？</strong> 在付費頁面點擊「解鎖全部」。購買透過 Apple App Store 處理，永久解鎖所有恐龍、時間線和地圖。</li>
+                <li><strong>如何恢復購買？</strong> 進入付費頁面，點擊「恢復購買」。請確保使用原始購買時的 Apple ID 登入。</li>
+                <li><strong>為什麼 AR 中看不到恐龍？</strong> AR 需要 A9 晶片或更新裝置（iPhone 6s 及以上）。請在「設定 → Dinosaurs」中確認已開啟相機權限。</li>
+                <li><strong>如何切換語言？</strong> 進入「個人」分頁，點擊「語言」即可從 7 種語言中選擇，也可以跟隨系統語言。</li>
+                <li><strong>App 需要連網嗎？</strong> 不需要。所有內容儲存在本機裝置上，無需網路連線。</li>
+            </ul>
+
+            <h2>故障排除</h2>
+            <ul>
+                <li><strong>啟動時閃退：</strong> 強制關閉 App 後重新開啟。如問題持續，請重新啟動裝置。</li>
+                <li><strong>購買無法恢復：</strong> 請確認使用正確的 Apple ID 登入，前往「設定 → [你的姓名]」檢查。</li>
+                <li><strong>AR 模型不顯示：</strong> 檢查相機權限是否已授予。移動到光線充足、平坦的表面以獲得更好的追蹤效果。</li>
+                <li><strong>音訊無法播放：</strong> 檢查裝置音量，確保靜音開關已關閉。</li>
+            </ul>
+
+            <h2>聯絡我們</h2>
+            <p>如需進一步協助，請寄送電子郵件：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                電子郵件：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 日本語 ====== -->
+        <div class="section" id="sec-ja">
+            <h2>はじめに</h2>
+            <p><strong>Dinosaurs</strong> へようこそ！実物大の 3D 恐竜モデルを探索し、イラスト付きタイムラインと地図で各物种について学び、異なる恐竜の大きさを比較できます。拡張現実では人間模型的の隣に恐竜を配置することもできます。</p>
+
+            <h2>よくある質問</h2>
+            <ul>
+                <li><strong>すべてのコンテンツをアンロックするには？</strong> 課金ページで「すべてアンロック」をタップしてください。購入は Apple App Store 経由で処理され、すべての恐竜、タイムライン、地図が永久にアンロックされます。</li>
+                <li><strong>購入を復元するには？</strong> 課金ページに移動し、「購入を復元」をタップしてください。元の購入に使用した Apple ID でサインインしていることを確認してください。</li>
+                <li><strong>AR で恐竜が見えないのはなぜ？</strong> AR には A9 チップ以降のデバイス（iPhone 6s 以降）が必要です。設定 → Dinosaurs でカメラ権限が有効になっていることを確認してください。</li>
+                <li><strong>言語を変更するには？</strong> プロフィールタブに移動し、「言語」をタップして 7 つの言語から選択できます。システム言語に追従することもできます。</li>
+                <li><strong>アプリはオフラインで動作しますか？</strong> はい。すべてのコンテンツはデバイスに保存されます。インターネット接続は不要です。</li>
+            </ul>
+
+            <h2>トラブルシューティング</h2>
+            <ul>
+                <li><strong>起動時にクラッシュする：</strong> アプリを強制終了して再度開いてください。問題が続く場合はデバイスを再起動してください。</li>
+                <li><strong>購入が復元されない：</strong>正しい Apple ID でサインインしていることを確認してください。設定 → [あなたの名前] で確認できます。</li>
+                <li><strong>AR モデルが表示されない：</strong>カメラ権限が付与されていることを確認してください。追跡を改善するには、明るく平らな面に移動してください。</li>
+                <li><strong>オーディオが再生されない：</strong>デバイスの音量を確認し、マナースイッチがオフになっていることを確認してください。</li>
+            </ul>
+
+            <h2>お問い合わせ</h2>
+            <p>さらにサポートが必要な場合は、メールでお問い合わせください：</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                メール：<a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== 한국어 ====== -->
+        <div class="section" id="sec-ko">
+            <h2>시작하기</h2>
+            <p><strong>Dinosaurs</strong>에 오신 것을 환영합니다! 실물 크기의 3D 공룡 모델을 탐색하고, 일러스트가 있는 타임라인과 지도로 각 종에 대해 배우며, 다양한 공룡의 크기를 비교할 수 있습니다. 증강 현실에서는 사람 모델 옆에 공룡을 배치할 수도 있습니다.</p>
+
+            <h2>자주 묻는 질문</h2>
+            <ul>
+                <li><strong>모든 콘텐츠를 어떻게 잠금 해제하나요?</strong> 결제 페이지에서 "모두 잠금 해제"를 탭하세요. 구매는 Apple App Store를 통해 처리되며, 모든 공룡, 타임라인, 지도가 영구적으로 잠금 해제됩니다.</li>
+                <li><strong>구매를 복원하려면?</strong> 결제 페이지로 이동하여 "구매 복원"을 탭하세요. 원래 구매에 사용한 Apple ID로 로그인되어 있는지 확인하세요.</li>
+                <li><strong>AR에서 공룡이 보이지 않는 이유는?</strong> AR은 A9 칩 이상의 기기(iPhone 6s 이상)가 필요합니다. 설정 → Dinosaurs에서 카메라 권한이 활성화되어 있는지 확인하세요.</li>
+                <li><strong>언어를 변경하려면?</strong> 프로필 탭으로 이동하여 "언어"를 탭하면 7개 언어 중에서 선택할 수 있습니다. 시스템 언어를 따를 수도 있습니다.</li>
+                <li><strong>앱이 오프라인에서 작동하나요?</strong> 네. 모든 콘텐츠가 기기에 저장됩니다. 인터넷 연결이 필요하지 않습니다.</li>
+            </ul>
+
+            <h2>문제 해결</h2>
+            <ul>
+                <li><strong>실행 시 충돌:</strong> 앱을 강제 종료한 후 다시 열어주세요. 문제가 지속되면 기기를 재시작하세요.</li>
+                <li><strong>구매가 복원되지 않음:</strong> 올바른 Apple ID로 로그인되어 있는지 확인하세요. 설정 → [이름]에서 확인할 수 있습니다.</li>
+                <li><strong>AR 모델이 표시되지 않음:</strong> 카메라 권한이 부여되었는지 확인하세요. 더 나은 추적을 위해 밝고 평평한 표면으로 이동하세요.</li>
+                <li><strong>오디오가 재생되지 않음:</strong> 기기 음량을 확인하고 무음 스위치가 꺼져 있는지 확인하세요.</li>
+            </ul>
+
+            <h2>문의하기</h2>
+            <p>추가 지원이 필요하시면 이메일로 연락해 주세요:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                이메일: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== Français ====== -->
+        <div class="section" id="sec-fr">
+            <h2>Pour commencer</h2>
+            <p>Bienvenue dans <strong>Dinosaurs</strong> ! Explorez des modèles 3D de dinosaures grandeur nature, découvrez chaque espèce grâce à des frises chronologiques et des cartes illustrées, et comparez la taille de différents dinosaures — placez-les même à côté d'une silhouette humaine en réalité augmentée.</p>
+
+            <h2>Questions fréquentes</h2>
+            <ul>
+                <li><strong>Comment débloquer tout le contenu ?</strong> Appuyez sur « Tout débloquer » dans la page d'achat. L'achat est traité via l'App Store d'Apple et débloque définitivement tous les dinosaures, frises chronologiques et cartes.</li>
+                <li><strong>Comment restaurer mon achat ?</strong> Allez dans la page d'achat et appuyez sur « Restaurer les achats ». Assurez-vous d'être connecté avec le même identifiant Apple que celui utilisé pour l'achat initial.</li>
+                <li><strong>Pourquoi le dinosaure n'apparaît-il pas en RA ?</strong> La RA nécessite une puce A9 ou ultérieure (iPhone 6s et plus récent). Vérifiez que l'autorisation de l'appareil photo est activée dans Réglages → Dinosaurs.</li>
+                <li><strong>Comment changer la langue ?</strong> Allez dans l'onglet Profil et appuyez sur « Langue » pour choisir parmi 7 langues. Vous pouvez aussi suivre la langue du système.</li>
+                <li><strong>L'application fonctionne-t-elle hors ligne ?</strong> Oui. Tout le contenu est stocké sur votre appareil. Aucune connexion Internet n'est requise.</li>
+            </ul>
+
+            <h2>Dépannage</h2>
+            <ul>
+                <li><strong>Crash au lancement :</strong> Forcez la fermeture de l'application et rouvrez-la. Si le problème persiste, redémarrez votre appareil.</li>
+                <li><strong>Achat non restauré :</strong> Vérifiez que vous êtes connecté avec le bon identifiant Apple. Allez dans Réglages → [Votre nom] pour vérifier.</li>
+                <li><strong>Le modèle RA n'apparaît pas :</strong> Vérifiez que l'autorisation de l'appareil photo est accordée. Déplacez-vous vers une surface plane et bien éclairée pour un meilleur suivi.</li>
+                <li><strong>L'audio ne se lit pas :</strong> Vérifiez le volume de votre appareil et assurez-vous que le mode silencieux est désactivé.</li>
+            </ul>
+
+            <h2>Nous contacter</h2>
+            <p>Si vous avez besoin d'aide supplémentaire, veuillez nous envoyer un e-mail :</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                E-mail : <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ====== Español ====== -->
+        <div class="section" id="sec-es">
+            <h2>Primeros pasos</h2>
+            <p>¡Bienvenido a <strong>Dinosaurs</strong>! Explora modelos 3D de dinosaurios a tamaño real, aprende sobre cada especie a través de líneas de tiempo y mapas ilustrados, y compara el tamaño de diferentes dinosaurios — incluso colócalos junto a una figura humana en realidad aumentada.</p>
+
+            <h2>Preguntas frecuentes</h2>
+            <ul>
+                <li><strong>¿Cómo desbloqueo todo el contenido?</strong> Toca "Desbloquear todo" en la página de compra. La compra se procesa a través de Apple App Store y desbloquea permanentemente todos los dinosaurios, líneas de tiempo y mapas.</li>
+                <li><strong>¿Cómo restauro mi compra?</strong> Ve a la página de compra y toca "Restaurar compras". Asegúrate de haber iniciado sesión con el mismo Apple ID utilizado para la compra original.</li>
+                <li><strong>¿Por qué no veo el dinosaurio en RA?</strong> La RA requiere un chip A9 o posterior (iPhone 6s y más nuevos). Asegúrate de que el permiso de cámara esté activado en Ajustes → Dinosaurs.</li>
+                <li><strong>¿Cómo cambio el idioma?</strong> Ve a la pestaña Perfil y toca "Idioma" para elegir entre 7 idiomas. También puedes seguir el idioma del sistema.</li>
+                <li><strong>¿La app funciona sin conexión?</strong> Sí. Todo el contenido se almacena en tu dispositivo. No se necesita conexión a Internet.</li>
+            </ul>
+
+            <h2>Solución de problemas</h2>
+            <ul>
+                <li><strong>La app se cierra al abrir:</strong> Fuerza el cierre de la app y vuelve a abrirla. Si el problema persiste, reinicia tu dispositivo.</li>
+                <li><strong>La compra no se restaura:</strong> Asegúrate de haber iniciado sesión con el Apple ID correcto. Ve a Ajustes → [Tu nombre] para verificar.</li>
+                <li><strong>El modelo RA no aparece:</strong> Verifica que se haya otorgado el permiso de cámara. Muévete a una superficie plana y bien iluminada para un mejor seguimiento.</li>
+                <li><strong>El audio no se reproduce:</strong> Verifica el volumen de tu dispositivo y asegúrate de que el interruptor de silencio esté desactivado.</li>
+            </ul>
+
+            <h2>Contacto</h2>
+            <p>Si necesitas más ayuda, envíanos un correo electrónico:</p>
+            <p class="contact">
+                <strong>Peng Shuang</strong><br>
+                Correo: <a href="mailto:pengshuang.miyo@gmail.com">pengshuang.miyo@gmail.com</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const titles = {
+            'en':       { title: 'Support',           subtitle: 'Dinosaurs App — Technical Support' },
+            'zh-Hans':  { title: '技术支持',            subtitle: 'Dinosaurs App — 技术支持' },
+            'zh-Hant':  { title: '技術支援',            subtitle: 'Dinosaurs App — 技術支援' },
+            'ja':       { title: 'サポート',            subtitle: 'Dinosaurs アプリ — テクニカルサポート' },
+            'ko':       { title: '지원',               subtitle: 'Dinosaurs 앱 — 기술 지원' },
+            'fr':       { title: 'Support',           subtitle: 'App Dinosaurs — Support technique' },
+            'es':       { title: 'Soporte',           subtitle: 'App Dinosaurs — Soporte técnico' }
+        };
+        document.getElementById('lang-bar').addEventListener('click', function(e) {
+            const btn = e.target.closest('button[data-lang]');
+            if (!btn) return;
+            const lang = btn.dataset.lang;
+            document.querySelectorAll('.lang-bar button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById('sec-' + lang).classList.add('active');
+            const t = titles[lang];
+            document.getElementById('page-title').textContent = t.title;
+            document.getElementById('page-subtitle').textContent = t.subtitle;
+            document.documentElement.lang = lang;
+        });
+    </script>
+</body>
+</html>
